@@ -179,7 +179,7 @@
                 </h3>
                 <div class="intro-card p-6 sm:p-8 rounded-2xl shadow-lg space-y-6">
                     <p>本知识库的核心目标用户是<b>Emby或Jellyfin服务的普通使用者</b>，而非服务器的搭建和管理者。</p>
-                    <p class="text-secondary text-sm">内容核验日期：2026-09-14。价格、测试名额和商店链接会变，购买前请再看当前商店页。未标明实测的条目，只代表公开文档或原站收录，不保证你的设备和片源一定能直接播放。</p>
+                    <p class="text-secondary text-sm">内容核验日期：2026-12-21。价格、测试名额和商店链接会变，购买前请再看当前商店页。未标明实测的条目，只代表公开文档或原站收录，不保证你的设备和片源一定能直接播放。</p>
                 </div>
             </section>
 
@@ -196,6 +196,7 @@
                         <li><b>多源聚合与扩展型:</b> 可同时连接多个媒体服务器或网盘。 (代表: <code>VidHub</code>, <code>Moonfin</code>, <code>Hills</code>)</li>
                     </ol>
                     <p class="text-secondary text-sm">选客户端时先分清三件事：<b>直接播放</b>是设备和 App 能原样播；<b>转码</b>是服务器把视频重新加工，更容易卡；<b>Emby Premiere / App 解锁 / 第三方内购</b>是不同收费项，不要混为一谈。</p>
+                    <p class="text-secondary text-sm"><b>Jellyfin 12.x 兼容提醒（2026-12 核对）：</b>Jellyfin 12.0 移除了旧的 <code>/emby/</code>、<code>/mediabrowser/</code> 路径和旧登录方式，长期未更新的第三方客户端可能连不上 12.x 服务器。选客户端时优先看它最近是否更新过、是否明确支持 12.x；老客户端先更新，更新不了就换一个。自己搭服务器的，从 10.11 升 12.x 前先备份，并移除第三方插件。</p>
                 </div>
             </section>
 
@@ -259,7 +260,7 @@
 
         <!-- 页脚 -->
         <footer class="text-center mt-20 pt-8 footer footer-border space-y-3">
-            <p class="text-secondary text-sm pb-8">2026-09-14 更新：修正过期说明，并补入 Moonfin、Fladder、Streamyfin、Jellyflix、iPlay、FluentFin 及官方基准客户端。</p>
+            <p class="text-secondary text-sm pb-8">2026-12-21 更新：加入 Jellyfin 12.x 兼容提醒与 JellyBox（Android TV 音乐客户端）条目。2026-09-14 更新：修正过期说明，并补入 Moonfin、Fladder、Streamyfin、Jellyflix、iPlay、FluentFin 及官方基准客户端。</p>
         </footer>
     </div>
 
@@ -299,6 +300,7 @@
             { name: 'Ghosten-Player', platform: ['android', 'android-tv'], desc: '完全开源的安卓播放器，支持Emby/Jellyfin、自动刮削及IPTV。计划支持桌面平台。', server: 'multi', price: '免费 (开源)', link: 'https://github.com/GhostenEditor/Ghosten-Player', linkText: 'GitHub' },
             { name: 'Jellyfin Media Player', platform: ['macos', 'windows', 'linux'], desc: '<b>官方桌面播放器</b>。基于MPV核心，解码能力较强，适合作为电脑端基准。', server: 'jellyfin', price: '免费 (开源)', link: 'https://jellyfin.org/downloads/clients/', linkText: '官方网站' },
             { name: 'Jellyfin for Android TV', platform: ['android-tv'], desc: '<b>官方电视客户端</b>。为大屏和遥控器操作优化，也覆盖 Fire TV。', server: 'jellyfin', price: '免费 (开源)', link: 'https://jellyfin.org/downloads/clients/', linkText: '官方网站' },
+            { name: 'JellyBox', platform: ['android-tv'], desc: '<b>音乐播放器</b>，支持 Jellyfin / Emby。2026-12-15 Android TV 版在 Google Play 正式上线；2.14 支持智能播放列表、播放列表封面、桌面 TV 模式，并可通过 Companion 上传音乐到服务器（含 CUE/FLAC 分轨）。注意：这是音乐客户端，影视播放请看本区其他条目。', server: 'multi', price: '查看当前商店页', link: 'https://jellybox.updatify.io/', linkText: '官方网站' },
             { name: 'Jellyfin MPV Shim', platform: ['macos', 'windows', 'linux'], desc: '<b>官方投放接收端</b>。从网页界面投到本地 MPV，不是带海报墙的完整客户端。', server: 'jellyfin', price: '免费 (开源)', link: 'https://jellyfin.org/downloads/clients/', linkText: '官方网站' },
             { name: 'Jellyfin for Kodi', platform: ['plugins'], desc: '<b>Kodi 完整同步插件</b>。把选定媒体库的元数据同步进 Kodi 本地数据库。', server: 'jellyfin', price: '免费 (开源)', link: 'https://jellyfin.org/docs/general/clients/kodi', linkText: '官方文档' },
             { name: 'JellyCon', platform: ['plugins'], desc: '<b>Kodi 轻量插件</b>。在 Kodi 里直接浏览并播放 Jellyfin，不把整个媒体库同步进去。', server: 'jellyfin', price: '免费 (开源)', link: 'https://jellyfin.org/docs/general/clients/kodi', linkText: '官方文档' },
